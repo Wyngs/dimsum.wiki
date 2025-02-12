@@ -1,1 +1,1 @@
-Meeting Notes: https://github.com/Wyngs/dimsum/wiki/List-of-Meetings:
+Meeting Notes: https://github.com/Wyngs/dimsum/wiki/List-of-Meetings
